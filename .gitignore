@@ -3,3 +3,5 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+reviews.sqlite3
+reviews.sqlite3-*
