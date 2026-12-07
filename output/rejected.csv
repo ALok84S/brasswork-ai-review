@@ -1,0 +1,4 @@
+﻿line_number,application_id,reason
+156,,Expecting property name enclosed in double quotes: line 2 column 1 (char 351)
+38,APP-99744,Applicant must provide email or phone
+116,APP-99745,At least one requested area is required

@@ -1,0 +1,963 @@
+﻿application_id,area_id,check,result,detail
+APP-52884,METAL,area_open,pass,Area is open
+APP-52884,METAL,age,pass,Age requirement satisfied (20 years)
+APP-52884,METAL,induction,fail,Valid IND-METAL induction not found
+APP-52884,METAL,availability,pass,Overlap of 120 minutes
+APP-20335,PRINT3D,area_open,pass,Area is open
+APP-20335,PRINT3D,age,pass,Age requirement satisfied (27 years)
+APP-20335,PRINT3D,induction,pass,Valid induction already on record
+APP-20335,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-52647,PRINT3D,area_open,pass,Area is open
+APP-52647,PRINT3D,age,pass,Age requirement satisfied (32 years)
+APP-52647,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-52647,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-90272,ELEC,area_open,pass,Area is open
+APP-90272,ELEC,age,pass,Age requirement satisfied (45 years)
+APP-90272,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-90272,ELEC,availability,pass,Overlap of 120 minutes
+APP-38531,PRINT3D,area_open,pass,Area is open
+APP-38531,PRINT3D,age,pass,Age requirement satisfied (21 years)
+APP-38531,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-38531,PRINT3D,availability,pass,Overlap of 60 minutes
+APP-98944,PRINT3D,area_open,pass,Area is open
+APP-98944,PRINT3D,age,pass,Age requirement satisfied (30 years)
+APP-98944,PRINT3D,induction,pass,Valid induction already on record
+APP-98944,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-45073,ELEC,area_open,pass,Area is open
+APP-45073,ELEC,age,fail,Named guardian required for applicants under 16
+APP-45073,ELEC,induction,pass,Valid induction already on record
+APP-45073,ELEC,availability,pass,Overlap of 60 minutes
+APP-69137,METAL,area_open,pass,Area is open
+APP-69137,METAL,age,pass,Age requirement satisfied (46 years)
+APP-69137,METAL,induction,fail,Valid IND-METAL induction not found
+APP-69137,METAL,availability,pass,Overlap of 150 minutes
+APP-52059,WOOD,area_open,pass,Area is open
+APP-52059,WOOD,age,pass,Age requirement satisfied (37 years)
+APP-52059,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-52059,WOOD,availability,pass,Overlap of 150 minutes
+APP-66886,METAL,area_open,pass,Area is open
+APP-66886,METAL,age,pass,Age requirement satisfied (22 years)
+APP-66886,METAL,induction,fail,Valid IND-METAL induction not found
+APP-66886,METAL,availability,pass,Overlap of 120 minutes
+APP-66886,PRINT3D,area_open,pass,Area is open
+APP-66886,PRINT3D,age,pass,Age requirement satisfied (22 years)
+APP-66886,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-66886,PRINT3D,availability,pass,Overlap of 60 minutes
+APP-60087,ELEC,area_open,pass,Area is open
+APP-60087,ELEC,age,pass,Age requirement satisfied (37 years)
+APP-60087,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-60087,ELEC,availability,pass,Overlap of 120 minutes
+APP-57681,ELEC,area_open,pass,Area is open
+APP-57681,ELEC,age,pass,Age requirement satisfied (34 years)
+APP-57681,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-57681,ELEC,availability,pass,Overlap of 150 minutes
+APP-83531,PRINT3D,area_open,pass,Area is open
+APP-83531,PRINT3D,age,pass,Age requirement satisfied (27 years)
+APP-83531,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-83531,PRINT3D,availability,pass,Overlap of 90 minutes
+APP-56378,ELEC,area_open,pass,Area is open
+APP-56378,ELEC,age,pass,Age requirement satisfied (48 years)
+APP-56378,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-56378,ELEC,availability,pass,Overlap of 150 minutes
+APP-11497,ELEC,area_open,pass,Area is open
+APP-11497,ELEC,age,pass,Age requirement satisfied (34 years)
+APP-11497,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-11497,ELEC,availability,pass,Overlap of 90 minutes
+APP-88973,TEXT,area_open,pass,Area is open
+APP-88973,TEXT,age,pass,Age requirement satisfied (51 years)
+APP-88973,TEXT,induction,pass,Valid induction already on record
+APP-88973,TEXT,availability,pass,Overlap of 90 minutes
+APP-62005,PRINT3D,area_open,pass,Area is open
+APP-62005,PRINT3D,age,pass,Age requirement satisfied (20 years)
+APP-62005,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-62005,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-84154,PRINT3D,area_open,pass,Area is open
+APP-84154,PRINT3D,age,pass,Age requirement satisfied (34 years)
+APP-84154,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-84154,PRINT3D,availability,pass,Overlap of 60 minutes
+APP-36701,ELEC,area_open,pass,Area is open
+APP-36701,ELEC,age,pass,Age requirement satisfied (33 years)
+APP-36701,ELEC,induction,pass,Valid induction already on record
+APP-36701,ELEC,availability,pass,Overlap of 120 minutes
+APP-74638,PRINT3D,area_open,pass,Area is open
+APP-74638,PRINT3D,age,pass,Age requirement satisfied (44 years)
+APP-74638,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-74638,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-67519,PRINT3D,area_open,pass,Area is open
+APP-67519,PRINT3D,age,pass,Age requirement satisfied (51 years)
+APP-67519,PRINT3D,induction,pass,Valid induction already on record
+APP-67519,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-67519,TEXT,area_open,pass,Area is open
+APP-67519,TEXT,age,pass,Age requirement satisfied (51 years)
+APP-67519,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-67519,TEXT,availability,pass,Overlap of 90 minutes
+APP-42171,WOOD,area_open,pass,Area is open
+APP-42171,WOOD,age,pass,Age requirement satisfied (48 years)
+APP-42171,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-42171,WOOD,availability,pass,Overlap of 180 minutes
+APP-76574,ELEC,area_open,pass,Area is open
+APP-76574,ELEC,age,pass,Age requirement satisfied (30 years)
+APP-76574,ELEC,induction,pass,Valid induction already on record
+APP-76574,ELEC,availability,pass,Overlap of 150 minutes
+APP-28834,WOOD,area_open,pass,Area is open
+APP-28834,WOOD,age,pass,Age requirement satisfied (53 years)
+APP-28834,WOOD,induction,pass,Valid induction already on record
+APP-28834,WOOD,availability,pass,Overlap of 180 minutes
+APP-58016,WOOD,area_open,pass,Area is open
+APP-58016,WOOD,age,pass,Age requirement satisfied (47 years)
+APP-58016,WOOD,induction,pass,Valid induction already on record
+APP-58016,WOOD,availability,pass,Overlap of 120 minutes
+APP-30240,ELEC,area_open,pass,Area is open
+APP-30240,ELEC,age,pass,Age requirement satisfied (54 years)
+APP-30240,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-30240,ELEC,availability,pass,Overlap of 90 minutes
+APP-33860,PRINT3D,area_open,pass,Area is open
+APP-33860,PRINT3D,age,pass,Age requirement satisfied (54 years)
+APP-33860,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-33860,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-80491,WOOD,area_open,pass,Area is open
+APP-80491,WOOD,age,pass,Age requirement satisfied (52 years)
+APP-80491,WOOD,induction,pass,Valid induction already on record
+APP-80491,WOOD,availability,pass,Overlap of 150 minutes
+APP-23813,TEXT,area_open,pass,Area is open
+APP-23813,TEXT,age,pass,Age requirement satisfied (41 years)
+APP-23813,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-23813,TEXT,availability,pass,Overlap of 150 minutes
+APP-73296,ELEC,area_open,pass,Area is open
+APP-73296,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-73296,ELEC,induction,pass,Valid induction already on record
+APP-73296,ELEC,availability,pass,Overlap of 120 minutes
+APP-43745,ELEC,area_open,pass,Area is open
+APP-43745,ELEC,age,pass,Age requirement satisfied (32 years)
+APP-43745,ELEC,induction,pass,Valid induction already on record
+APP-43745,ELEC,availability,pass,Overlap of 180 minutes
+APP-41327,PRINT3D,area_open,pass,Area is open
+APP-41327,PRINT3D,age,pass,Age requirement satisfied (54 years)
+APP-41327,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-41327,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-98719,PRINT3D,area_open,pass,Area is open
+APP-98719,PRINT3D,age,pass,Age requirement satisfied (40 years)
+APP-98719,PRINT3D,induction,pass,Valid induction already on record
+APP-98719,PRINT3D,availability,pass,Overlap of 90 minutes
+APP-98719,WOOD,area_open,pass,Area is open
+APP-98719,WOOD,age,pass,Age requirement satisfied (40 years)
+APP-98719,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-98719,WOOD,availability,pass,Overlap of 60 minutes
+APP-33641,ELEC,area_open,pass,Area is open
+APP-33641,ELEC,age,pass,Age requirement satisfied (35 years)
+APP-33641,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-33641,ELEC,availability,pass,Overlap of 120 minutes
+APP-33641,ROBOTICS,area_open,unclear,Unknown area ID
+APP-82732,ELEC,area_open,pass,Area is open
+APP-82732,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-82732,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-82732,ELEC,availability,pass,Overlap of 90 minutes
+APP-33857,METAL,area_open,pass,Area is open
+APP-33857,METAL,age,pass,Age requirement satisfied (33 years)
+APP-33857,METAL,induction,pass,Valid induction already on record
+APP-33857,METAL,availability,pass,Overlap of 120 minutes
+APP-66664,METAL,area_open,pass,Area is open
+APP-66664,METAL,age,pass,Age requirement satisfied (41 years)
+APP-66664,METAL,induction,fail,Valid IND-METAL induction not found
+APP-66664,METAL,availability,pass,Overlap of 180 minutes
+APP-70417,WOOD,area_open,pass,Area is open
+APP-70417,WOOD,age,pass,Age requirement satisfied (17 years)
+APP-70417,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-70417,WOOD,availability,pass,Overlap of 150 minutes
+APP-67169,ELEC,area_open,pass,Area is open
+APP-67169,ELEC,age,pass,Age requirement satisfied (35 years)
+APP-67169,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-67169,ELEC,availability,pass,Overlap of 150 minutes
+APP-66903,ELEC,area_open,pass,Area is open
+APP-66903,ELEC,age,pass,Age requirement satisfied (40 years)
+APP-66903,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-66903,ELEC,availability,pass,Overlap of 120 minutes
+APP-66903,METAL,area_open,pass,Area is open
+APP-66903,METAL,age,pass,Age requirement satisfied (40 years)
+APP-66903,METAL,induction,fail,Valid IND-METAL induction not found
+APP-66903,METAL,availability,pass,Overlap of 150 minutes
+APP-65921,PRINT3D,area_open,pass,Area is open
+APP-65921,PRINT3D,age,pass,Age requirement satisfied (23 years)
+APP-65921,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-65921,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-65921,TEXT,area_open,pass,Area is open
+APP-65921,TEXT,age,pass,Age requirement satisfied (23 years)
+APP-65921,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-65921,TEXT,availability,pass,Overlap of 120 minutes
+APP-85552,ELEC,area_open,pass,Area is open
+APP-85552,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-85552,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-85552,ELEC,availability,pass,Overlap of 150 minutes
+APP-48805,ELEC,area_open,pass,Area is open
+APP-48805,ELEC,age,pass,Age requirement satisfied (35 years)
+APP-48805,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-48805,ELEC,availability,unclear,Applicant timezone is missing
+APP-27448,METAL,area_open,pass,Area is open
+APP-27448,METAL,age,pass,Age requirement satisfied (43 years)
+APP-27448,METAL,induction,fail,Valid IND-METAL induction not found
+APP-27448,METAL,availability,pass,Overlap of 150 minutes
+APP-16126,ELEC,area_open,pass,Area is open
+APP-16126,ELEC,age,pass,Age requirement satisfied (44 years)
+APP-16126,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-16126,ELEC,availability,pass,Overlap of 120 minutes
+APP-18352,ELEC,area_open,pass,Area is open
+APP-18352,ELEC,age,pass,Age requirement satisfied (20 years)
+APP-18352,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-18352,ELEC,availability,pass,Overlap of 180 minutes
+APP-84400,WOOD,area_open,pass,Area is open
+APP-84400,WOOD,age,pass,Age requirement satisfied (21 years)
+APP-84400,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-84400,WOOD,availability,pass,Overlap of 180 minutes
+APP-96180,ELEC,area_open,pass,Area is open
+APP-96180,ELEC,age,pass,Age requirement satisfied (29 years)
+APP-96180,ELEC,induction,pass,Valid induction already on record
+APP-96180,ELEC,availability,pass,Overlap of 150 minutes
+APP-45418,METAL,area_open,pass,Area is open
+APP-45418,METAL,age,pass,Age requirement satisfied (22 years)
+APP-45418,METAL,induction,fail,Valid IND-METAL induction not found
+APP-45418,METAL,availability,pass,Overlap of 120 minutes
+APP-52262,ELEC,area_open,pass,Area is open
+APP-52262,ELEC,age,pass,Age requirement satisfied (52 years)
+APP-52262,ELEC,induction,pass,Valid induction already on record
+APP-52262,ELEC,availability,pass,Overlap of 180 minutes
+APP-70670,ELEC,area_open,pass,Area is open
+APP-70670,ELEC,age,pass,Age requirement satisfied (19 years)
+APP-70670,ELEC,induction,pass,Valid induction already on record
+APP-70670,ELEC,availability,pass,Overlap of 90 minutes
+APP-24485,ELEC,area_open,pass,Area is open
+APP-24485,ELEC,age,pass,Age requirement satisfied (31 years)
+APP-24485,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-24485,ELEC,availability,pass,Overlap of 180 minutes
+APP-24485,WOOD,area_open,pass,Area is open
+APP-24485,WOOD,age,pass,Age requirement satisfied (31 years)
+APP-24485,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-24485,WOOD,availability,pass,Overlap of 180 minutes
+APP-26720,METAL,area_open,pass,Area is open
+APP-26720,METAL,age,pass,Age requirement satisfied (49 years)
+APP-26720,METAL,induction,pass,Valid induction already on record
+APP-26720,METAL,availability,pass,Overlap of 120 minutes
+APP-79759,ELEC,area_open,pass,Area is open
+APP-79759,ELEC,age,pass,Age requirement satisfied (55 years)
+APP-79759,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-79759,ELEC,availability,pass,Overlap of 120 minutes
+APP-36644,WOOD,area_open,pass,Area is open
+APP-36644,WOOD,age,pass,Age requirement satisfied (51 years)
+APP-36644,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-36644,WOOD,availability,pass,Overlap of 150 minutes
+APP-10522,METAL,area_open,pass,Area is open
+APP-10522,METAL,age,pass,Age requirement satisfied (19 years)
+APP-10522,METAL,induction,fail,Valid IND-METAL induction not found
+APP-10522,METAL,availability,pass,Overlap of 120 minutes
+APP-48812,ELEC,area_open,pass,Area is open
+APP-48812,ELEC,age,pass,Age requirement satisfied (50 years)
+APP-48812,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-48812,ELEC,availability,pass,Overlap of 90 minutes
+APP-99362,PRINT3D,area_open,pass,Area is open
+APP-99362,PRINT3D,age,pass,Age requirement satisfied (47 years)
+APP-99362,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-99362,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-97737,ELEC,area_open,pass,Area is open
+APP-97737,ELEC,age,pass,Age requirement satisfied (37 years)
+APP-97737,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-97737,ELEC,availability,pass,Overlap of 180 minutes
+APP-32866,METAL,area_open,pass,Area is open
+APP-32866,METAL,age,pass,Age requirement satisfied (28 years)
+APP-32866,METAL,induction,pass,Valid induction already on record
+APP-32866,METAL,availability,pass,Overlap of 150 minutes
+APP-16140,ELEC,area_open,pass,Area is open
+APP-16140,ELEC,age,pass,Age requirement satisfied (33 years)
+APP-16140,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-16140,ELEC,availability,pass,Overlap of 120 minutes
+APP-80764,METAL,area_open,pass,Area is open
+APP-80764,METAL,age,pass,Age requirement satisfied (54 years)
+APP-80764,METAL,induction,fail,Valid IND-METAL induction not found
+APP-80764,METAL,availability,pass,Overlap of 120 minutes
+APP-37559,ELEC,area_open,pass,Area is open
+APP-37559,ELEC,age,pass,Age requirement satisfied (53 years)
+APP-37559,ELEC,induction,pass,Valid induction already on record
+APP-37559,ELEC,availability,pass,Overlap of 90 minutes
+APP-59516,ELEC,area_open,pass,Area is open
+APP-59516,ELEC,age,pass,Age requirement satisfied (47 years)
+APP-59516,ELEC,induction,pass,Valid induction already on record
+APP-59516,ELEC,availability,pass,Overlap of 120 minutes
+APP-73207,WOOD,area_open,pass,Area is open
+APP-73207,WOOD,age,pass,Age requirement satisfied (22 years)
+APP-73207,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-73207,WOOD,availability,pass,Overlap of 180 minutes
+APP-95184,WOOD,area_open,pass,Area is open
+APP-95184,WOOD,age,pass,Age requirement satisfied (22 years)
+APP-95184,WOOD,induction,pass,Valid induction already on record
+APP-95184,WOOD,availability,pass,Overlap of 180 minutes
+APP-15314,ELEC,area_open,pass,Area is open
+APP-15314,ELEC,age,pass,Age requirement satisfied (21 years)
+APP-15314,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-15314,ELEC,availability,pass,Overlap of 90 minutes
+APP-58709,ELEC,area_open,pass,Area is open
+APP-58709,ELEC,age,pass,Age requirement satisfied (22 years)
+APP-58709,ELEC,induction,pass,Valid induction already on record
+APP-58709,ELEC,availability,pass,Overlap of 90 minutes
+APP-61534,WOOD,area_open,pass,Area is open
+APP-61534,WOOD,age,pass,Age requirement satisfied (42 years)
+APP-61534,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-61534,WOOD,availability,pass,Overlap of 120 minutes
+APP-72578,ELEC,area_open,pass,Area is open
+APP-72578,ELEC,age,pass,Age requirement satisfied (42 years)
+APP-72578,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-72578,ELEC,availability,pass,Overlap of 120 minutes
+APP-72578,METAL,area_open,pass,Area is open
+APP-72578,METAL,age,pass,Age requirement satisfied (42 years)
+APP-72578,METAL,induction,fail,Valid IND-METAL induction not found
+APP-72578,METAL,availability,pass,Overlap of 120 minutes
+APP-52206,TEXT,area_open,pass,Area is open
+APP-52206,TEXT,age,pass,Age requirement satisfied (25 years)
+APP-52206,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-52206,TEXT,availability,pass,Overlap of 120 minutes
+APP-69456,WOOD,area_open,pass,Area is open
+APP-69456,WOOD,age,pass,Age requirement satisfied (48 years)
+APP-69456,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-69456,WOOD,availability,pass,Overlap of 60 minutes
+APP-73351,METAL,area_open,pass,Area is open
+APP-73351,METAL,age,pass,Age requirement satisfied (32 years)
+APP-73351,METAL,induction,fail,Valid IND-METAL induction not found
+APP-73351,METAL,availability,pass,Overlap of 60 minutes
+APP-13296,METAL,area_open,pass,Area is open
+APP-13296,METAL,age,pass,Age requirement satisfied (46 years)
+APP-13296,METAL,induction,pass,Valid induction already on record
+APP-13296,METAL,availability,pass,Overlap of 120 minutes
+APP-13296,TEXT,area_open,pass,Area is open
+APP-13296,TEXT,age,pass,Age requirement satisfied (46 years)
+APP-13296,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-13296,TEXT,availability,pass,Overlap of 180 minutes
+APP-69611,PRINT3D,area_open,pass,Area is open
+APP-69611,PRINT3D,age,pass,Age requirement satisfied (27 years)
+APP-69611,PRINT3D,induction,pass,Valid induction already on record
+APP-69611,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-34826,ELEC,area_open,pass,Area is open
+APP-34826,ELEC,age,pass,Age requirement satisfied (30 years)
+APP-34826,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-34826,ELEC,availability,pass,Overlap of 120 minutes
+APP-62513,TEXT,area_open,pass,Area is open
+APP-62513,TEXT,age,pass,Age requirement satisfied (48 years)
+APP-62513,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-62513,TEXT,availability,unclear,Applicant timezone is missing
+APP-58814,ELEC,area_open,pass,Area is open
+APP-58814,ELEC,age,pass,Age requirement satisfied (41 years)
+APP-58814,ELEC,induction,pass,Valid induction already on record
+APP-58814,ELEC,availability,pass,Overlap of 120 minutes
+APP-58814,TEXT,area_open,pass,Area is open
+APP-58814,TEXT,age,pass,Age requirement satisfied (41 years)
+APP-58814,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-58814,TEXT,availability,pass,Overlap of 90 minutes
+APP-99248,ELEC,area_open,pass,Area is open
+APP-99248,ELEC,age,pass,Age requirement satisfied (38 years)
+APP-99248,ELEC,induction,pass,Valid induction already on record
+APP-99248,ELEC,availability,pass,Overlap of 120 minutes
+APP-50106,ELEC,area_open,pass,Area is open
+APP-50106,ELEC,age,pass,Age requirement satisfied (44 years)
+APP-50106,ELEC,induction,pass,Valid induction already on record
+APP-50106,ELEC,availability,pass,Overlap of 90 minutes
+APP-14215,PRINT3D,area_open,pass,Area is open
+APP-14215,PRINT3D,age,pass,Age requirement satisfied (52 years)
+APP-14215,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-14215,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-20679,ELEC,area_open,pass,Area is open
+APP-20679,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-20679,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-20679,ELEC,availability,pass,Overlap of 150 minutes
+APP-24484,ELEC,area_open,pass,Area is open
+APP-24484,ELEC,age,pass,Age requirement satisfied (29 years)
+APP-24484,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-24484,ELEC,availability,pass,Overlap of 150 minutes
+APP-99196,ELEC,area_open,pass,Area is open
+APP-99196,ELEC,age,pass,Age requirement satisfied (45 years)
+APP-99196,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-99196,ELEC,availability,pass,Overlap of 90 minutes
+APP-40355,ELEC,area_open,pass,Area is open
+APP-40355,ELEC,age,pass,Age requirement satisfied (30 years)
+APP-40355,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-40355,ELEC,availability,pass,Overlap of 120 minutes
+APP-23997,ELEC,area_open,pass,Area is open
+APP-23997,ELEC,age,pass,Age requirement satisfied (42 years)
+APP-23997,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-23997,ELEC,availability,pass,Overlap of 90 minutes
+APP-38182,ELEC,area_open,pass,Area is open
+APP-38182,ELEC,age,pass,Age requirement satisfied (46 years)
+APP-38182,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-38182,ELEC,availability,pass,Overlap of 90 minutes
+APP-38182,WOOD,area_open,pass,Area is open
+APP-38182,WOOD,age,pass,Age requirement satisfied (46 years)
+APP-38182,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-38182,WOOD,availability,pass,Overlap of 150 minutes
+APP-39715,ELEC,area_open,pass,Area is open
+APP-39715,ELEC,age,pass,Age requirement satisfied (40 years)
+APP-39715,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-39715,ELEC,availability,pass,Overlap of 180 minutes
+APP-76366,WOOD,area_open,pass,Area is open
+APP-76366,WOOD,age,pass,Age requirement satisfied (31 years)
+APP-76366,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-76366,WOOD,availability,pass,Overlap of 150 minutes
+APP-95288,ELEC,area_open,pass,Area is open
+APP-95288,ELEC,age,pass,Age requirement satisfied (42 years)
+APP-95288,ELEC,induction,pass,Valid induction already on record
+APP-95288,ELEC,availability,pass,Overlap of 90 minutes
+APP-15574,PRINT3D,area_open,pass,Area is open
+APP-15574,PRINT3D,age,pass,Age requirement satisfied (48 years)
+APP-15574,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-15574,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-15574,WOOD,area_open,pass,Area is open
+APP-15574,WOOD,age,pass,Age requirement satisfied (48 years)
+APP-15574,WOOD,induction,pass,Valid induction already on record
+APP-15574,WOOD,availability,pass,Overlap of 120 minutes
+APP-96792,ELEC,area_open,pass,Area is open
+APP-96792,ELEC,age,pass,Age requirement satisfied (32 years)
+APP-96792,ELEC,induction,pass,Valid induction already on record
+APP-96792,ELEC,availability,pass,Overlap of 120 minutes
+APP-55139,PRINT3D,area_open,pass,Area is open
+APP-55139,PRINT3D,age,pass,Age requirement satisfied (34 years)
+APP-55139,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-55139,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-55139,WOOD,area_open,pass,Area is open
+APP-55139,WOOD,age,pass,Age requirement satisfied (34 years)
+APP-55139,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-55139,WOOD,availability,pass,Overlap of 180 minutes
+APP-92177,METAL,area_open,pass,Area is open
+APP-92177,METAL,age,pass,Age requirement satisfied (24 years)
+APP-92177,METAL,induction,fail,Valid IND-METAL induction not found
+APP-92177,METAL,availability,pass,Overlap of 150 minutes
+APP-92177,TEXT,area_open,pass,Area is open
+APP-92177,TEXT,age,pass,Age requirement satisfied (24 years)
+APP-92177,TEXT,induction,pass,Valid induction already on record
+APP-92177,TEXT,availability,pass,Overlap of 180 minutes
+APP-83491,PRINT3D,area_open,pass,Area is open
+APP-83491,PRINT3D,age,pass,Age requirement satisfied (50 years)
+APP-83491,PRINT3D,induction,pass,Valid induction already on record
+APP-83491,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-89201,ELEC,area_open,pass,Area is open
+APP-89201,ELEC,age,pass,Age requirement satisfied (49 years)
+APP-89201,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-89201,ELEC,availability,pass,Overlap of 120 minutes
+APP-59520,METAL,area_open,pass,Area is open
+APP-59520,METAL,age,pass,Age requirement satisfied (37 years)
+APP-59520,METAL,induction,fail,Valid IND-METAL induction not found
+APP-59520,METAL,availability,pass,Overlap of 180 minutes
+APP-59520,PRINT3D,area_open,pass,Area is open
+APP-59520,PRINT3D,age,pass,Age requirement satisfied (37 years)
+APP-59520,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-59520,PRINT3D,availability,pass,Overlap of 90 minutes
+APP-66855,ELEC,area_open,pass,Area is open
+APP-66855,ELEC,age,pass,Age requirement satisfied (19 years)
+APP-66855,ELEC,induction,pass,Valid induction already on record
+APP-66855,ELEC,availability,pass,Overlap of 180 minutes
+APP-46201,TEXT,area_open,pass,Area is open
+APP-46201,TEXT,age,pass,Age requirement satisfied (45 years)
+APP-46201,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-46201,TEXT,availability,pass,Overlap of 180 minutes
+APP-82705,TEXT,area_open,pass,Area is open
+APP-82705,TEXT,age,pass,Age requirement satisfied (47 years)
+APP-82705,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-82705,TEXT,availability,pass,Overlap of 120 minutes
+APP-29769,TEXT,area_open,pass,Area is open
+APP-29769,TEXT,age,pass,Age requirement satisfied (36 years)
+APP-29769,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-29769,TEXT,availability,pass,Overlap of 90 minutes
+APP-99048,PRINT3D,area_open,pass,Area is open
+APP-99048,PRINT3D,age,pass,Age requirement satisfied (21 years)
+APP-99048,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-99048,PRINT3D,availability,pass,Overlap of 150 minutes
+APP-99048,WOOD,area_open,pass,Area is open
+APP-99048,WOOD,age,pass,Age requirement satisfied (21 years)
+APP-99048,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-99048,WOOD,availability,pass,Overlap of 120 minutes
+APP-52161,ELEC,area_open,pass,Area is open
+APP-52161,ELEC,age,pass,Age requirement satisfied (20 years)
+APP-52161,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-52161,ELEC,availability,pass,Overlap of 90 minutes
+APP-52161,TEXT,area_open,pass,Area is open
+APP-52161,TEXT,age,pass,Age requirement satisfied (20 years)
+APP-52161,TEXT,induction,pass,Valid induction already on record
+APP-52161,TEXT,availability,pass,Overlap of 150 minutes
+APP-62259,ELEC,area_open,pass,Area is open
+APP-62259,ELEC,age,pass,Age requirement satisfied (45 years)
+APP-62259,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-62259,ELEC,availability,pass,Overlap of 120 minutes
+APP-62259,TEXT,area_open,pass,Area is open
+APP-62259,TEXT,age,pass,Age requirement satisfied (45 years)
+APP-62259,TEXT,induction,pass,Valid induction already on record
+APP-62259,TEXT,availability,pass,Overlap of 180 minutes
+APP-30954,ELEC,area_open,pass,Area is open
+APP-30954,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-30954,ELEC,induction,pass,Valid induction already on record
+APP-30954,ELEC,availability,pass,Overlap of 150 minutes
+APP-10908,TEXT,area_open,pass,Area is open
+APP-10908,TEXT,age,pass,Age requirement satisfied (21 years)
+APP-10908,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-10908,TEXT,availability,pass,Overlap of 120 minutes
+APP-32812,PRINT3D,area_open,pass,Area is open
+APP-32812,PRINT3D,age,pass,Age requirement satisfied (37 years)
+APP-32812,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-32812,PRINT3D,availability,fail,No availability overlap of at least 60 minutes
+APP-73851,TEXT,area_open,pass,Area is open
+APP-73851,TEXT,age,pass,Age requirement satisfied (31 years)
+APP-73851,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-73851,TEXT,availability,pass,Overlap of 180 minutes
+APP-91732,ELEC,area_open,pass,Area is open
+APP-91732,ELEC,age,pass,Age requirement satisfied (27 years)
+APP-91732,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-91732,ELEC,availability,pass,Overlap of 150 minutes
+APP-91732,WOOD,area_open,pass,Area is open
+APP-91732,WOOD,age,pass,Age requirement satisfied (27 years)
+APP-91732,WOOD,induction,pass,Valid induction already on record
+APP-91732,WOOD,availability,pass,Overlap of 120 minutes
+APP-52397,ELEC,area_open,pass,Area is open
+APP-52397,ELEC,age,pass,Age requirement satisfied (35 years)
+APP-52397,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-52397,ELEC,availability,pass,Overlap of 150 minutes
+APP-53833,ELEC,area_open,pass,Area is open
+APP-53833,ELEC,age,pass,Age requirement satisfied (32 years)
+APP-53833,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-53833,ELEC,availability,pass,Overlap of 150 minutes
+APP-15030,ELEC,area_open,pass,Area is open
+APP-15030,ELEC,age,pass,Age requirement satisfied (39 years)
+APP-15030,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-15030,ELEC,availability,pass,Overlap of 60 minutes
+APP-15030,WOOD,area_open,pass,Area is open
+APP-15030,WOOD,age,pass,Age requirement satisfied (39 years)
+APP-15030,WOOD,induction,pass,Valid induction already on record
+APP-15030,WOOD,availability,pass,Overlap of 150 minutes
+APP-61010,ELEC,area_open,pass,Area is open
+APP-61010,ELEC,age,pass,Age requirement satisfied (40 years)
+APP-61010,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-61010,ELEC,availability,pass,Overlap of 150 minutes
+APP-56644,ELEC,area_open,pass,Area is open
+APP-56644,ELEC,age,pass,Age requirement satisfied (43 years)
+APP-56644,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-56644,ELEC,availability,pass,Overlap of 180 minutes
+APP-34913,WOOD,area_open,pass,Area is open
+APP-34913,WOOD,age,pass,Age requirement satisfied (29 years)
+APP-34913,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-34913,WOOD,availability,pass,Overlap of 120 minutes
+APP-89734,ELEC,area_open,pass,Area is open
+APP-89734,ELEC,age,pass,Age requirement satisfied (26 years)
+APP-89734,ELEC,induction,pass,Valid induction already on record
+APP-89734,ELEC,availability,pass,Overlap of 180 minutes
+APP-25710,WOOD,area_open,pass,Area is open
+APP-25710,WOOD,age,pass,Age requirement satisfied (41 years)
+APP-25710,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-25710,WOOD,availability,pass,Overlap of 180 minutes
+APP-16687,ELEC,area_open,pass,Area is open
+APP-16687,ELEC,age,pass,Age requirement satisfied (54 years)
+APP-16687,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-16687,ELEC,availability,pass,Overlap of 150 minutes
+APP-27607,ELEC,area_open,pass,Area is open
+APP-27607,ELEC,age,pass,Age requirement satisfied (35 years)
+APP-27607,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-27607,ELEC,availability,pass,Overlap of 180 minutes
+APP-89616,LASER,area_open,fail,Closed for renovation. Not taking new people.
+APP-65373,ELEC,area_open,pass,Area is open
+APP-65373,ELEC,age,pass,Age requirement satisfied (32 years)
+APP-65373,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-65373,ELEC,availability,pass,Overlap of 150 minutes
+APP-45161,WOOD,area_open,pass,Area is open
+APP-45161,WOOD,age,pass,Age requirement satisfied (49 years)
+APP-45161,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-45161,WOOD,availability,pass,Overlap of 180 minutes
+APP-59991,ELEC,area_open,pass,Area is open
+APP-59991,ELEC,age,pass,Age requirement satisfied (50 years)
+APP-59991,ELEC,induction,pass,Valid induction already on record
+APP-59991,ELEC,availability,pass,Overlap of 180 minutes
+APP-77995,ELEC,area_open,pass,Area is open
+APP-77995,ELEC,age,pass,Age requirement satisfied (42 years)
+APP-77995,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-77995,ELEC,availability,pass,Overlap of 120 minutes
+APP-39691,TEXT,area_open,pass,Area is open
+APP-39691,TEXT,age,pass,Age requirement satisfied (36 years)
+APP-39691,TEXT,induction,pass,Valid induction already on record
+APP-39691,TEXT,availability,pass,Overlap of 150 minutes
+APP-62653,ELEC,area_open,pass,Area is open
+APP-62653,ELEC,age,pass,Age requirement satisfied (52 years)
+APP-62653,ELEC,induction,pass,Valid induction already on record
+APP-62653,ELEC,availability,pass,Overlap of 120 minutes
+APP-41164,TEXT,area_open,pass,Area is open
+APP-41164,TEXT,age,pass,Age requirement satisfied (44 years)
+APP-41164,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-41164,TEXT,availability,pass,Overlap of 90 minutes
+APP-40318,TEXT,area_open,pass,Area is open
+APP-40318,TEXT,age,pass,Age requirement satisfied (31 years)
+APP-40318,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-40318,TEXT,availability,pass,Overlap of 120 minutes
+APP-66319,ELEC,area_open,pass,Area is open
+APP-66319,ELEC,age,pass,Age requirement satisfied (24 years)
+APP-66319,ELEC,induction,pass,Valid induction already on record
+APP-66319,ELEC,availability,pass,Overlap of 180 minutes
+APP-27262,ELEC,area_open,pass,Area is open
+APP-27262,ELEC,age,pass,Age requirement satisfied (45 years)
+APP-27262,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-27262,ELEC,availability,pass,Overlap of 180 minutes
+APP-92817,ELEC,area_open,pass,Area is open
+APP-92817,ELEC,age,pass,Age requirement satisfied (13 years)
+APP-92817,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-92817,ELEC,availability,pass,Overlap of 120 minutes
+APP-50133,METAL,area_open,pass,Area is open
+APP-50133,METAL,age,pass,Age requirement satisfied (51 years)
+APP-50133,METAL,induction,pass,Valid induction already on record
+APP-50133,METAL,availability,pass,Overlap of 120 minutes
+APP-15180,PRINT3D,area_open,pass,Area is open
+APP-15180,PRINT3D,age,pass,Age requirement satisfied (22 years)
+APP-15180,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-15180,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-84327,ELEC,area_open,pass,Area is open
+APP-84327,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-84327,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-84327,ELEC,availability,pass,Overlap of 60 minutes
+APP-84327,METAL,area_open,pass,Area is open
+APP-84327,METAL,age,pass,Age requirement satisfied (23 years)
+APP-84327,METAL,induction,fail,Valid IND-METAL induction not found
+APP-84327,METAL,availability,pass,Overlap of 90 minutes
+APP-63923,ELEC,area_open,pass,Area is open
+APP-63923,ELEC,age,pass,Age requirement satisfied (25 years)
+APP-63923,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-63923,ELEC,availability,pass,Overlap of 150 minutes
+APP-30327,ELEC,area_open,pass,Area is open
+APP-30327,ELEC,age,pass,Age requirement satisfied (46 years)
+APP-30327,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-30327,ELEC,availability,pass,Overlap of 60 minutes
+APP-30327,WOOD,area_open,pass,Area is open
+APP-30327,WOOD,age,pass,Age requirement satisfied (46 years)
+APP-30327,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-30327,WOOD,availability,pass,Overlap of 120 minutes
+APP-65488,ELEC,area_open,pass,Area is open
+APP-65488,ELEC,age,pass,Age requirement satisfied (53 years)
+APP-65488,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-65488,ELEC,availability,pass,Overlap of 150 minutes
+APP-19292,METAL,area_open,pass,Area is open
+APP-19292,METAL,age,pass,Age requirement satisfied (47 years)
+APP-19292,METAL,induction,fail,Valid IND-METAL induction not found
+APP-19292,METAL,availability,pass,Overlap of 150 minutes
+APP-87068,ELEC,area_open,pass,Area is open
+APP-87068,ELEC,age,pass,Age requirement satisfied (47 years)
+APP-87068,ELEC,induction,pass,Valid induction already on record
+APP-87068,ELEC,availability,pass,Overlap of 150 minutes
+APP-55600,TEXT,area_open,pass,Area is open
+APP-55600,TEXT,age,pass,Age requirement satisfied (47 years)
+APP-55600,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-55600,TEXT,availability,pass,Overlap of 150 minutes
+APP-55600,WOOD,area_open,pass,Area is open
+APP-55600,WOOD,age,pass,Age requirement satisfied (47 years)
+APP-55600,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-55600,WOOD,availability,pass,Overlap of 150 minutes
+APP-65114,ELEC,area_open,pass,Area is open
+APP-65114,ELEC,age,pass,Age requirement satisfied (54 years)
+APP-65114,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-65114,ELEC,availability,pass,Overlap of 120 minutes
+APP-19795,ELEC,area_open,pass,Area is open
+APP-19795,ELEC,age,pass,Age requirement satisfied (46 years)
+APP-19795,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-19795,ELEC,availability,pass,Overlap of 90 minutes
+APP-35292,ELEC,area_open,pass,Area is open
+APP-35292,ELEC,age,pass,Age requirement satisfied (20 years)
+APP-35292,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-35292,ELEC,availability,pass,Overlap of 60 minutes
+APP-35292,METAL,area_open,pass,Area is open
+APP-35292,METAL,age,pass,Age requirement satisfied (20 years)
+APP-35292,METAL,induction,fail,Valid IND-METAL induction not found
+APP-35292,METAL,availability,pass,Overlap of 60 minutes
+APP-54435,METAL,area_open,pass,Area is open
+APP-54435,METAL,age,pass,Age requirement satisfied (47 years)
+APP-54435,METAL,induction,fail,Valid IND-METAL induction not found
+APP-54435,METAL,availability,pass,Overlap of 180 minutes
+APP-96233,ELEC,area_open,pass,Area is open
+APP-96233,ELEC,age,pass,Age requirement satisfied (50 years)
+APP-96233,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-96233,ELEC,availability,pass,Overlap of 150 minutes
+APP-16273,ELEC,area_open,pass,Area is open
+APP-16273,ELEC,age,pass,Age requirement satisfied (51 years)
+APP-16273,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-16273,ELEC,availability,pass,Overlap of 120 minutes
+APP-60622,METAL,area_open,pass,Area is open
+APP-60622,METAL,age,pass,Age requirement satisfied (24 years)
+APP-60622,METAL,induction,fail,Valid IND-METAL induction not found
+APP-60622,METAL,availability,pass,Overlap of 120 minutes
+APP-90261,ELEC,area_open,pass,Area is open
+APP-90261,ELEC,age,pass,Age requirement satisfied (53 years)
+APP-90261,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-90261,ELEC,availability,pass,Overlap of 120 minutes
+APP-86729,WOOD,area_open,pass,Area is open
+APP-86729,WOOD,age,fail,Named guardian required for applicants under 18
+APP-86729,WOOD,induction,pass,Valid induction already on record
+APP-86729,WOOD,availability,pass,Overlap of 150 minutes
+APP-81625,ELEC,area_open,pass,Area is open
+APP-81625,ELEC,age,pass,Age requirement satisfied (54 years)
+APP-81625,ELEC,induction,pass,Valid induction already on record
+APP-81625,ELEC,availability,pass,Overlap of 180 minutes
+APP-81625,WOOD,area_open,pass,Area is open
+APP-81625,WOOD,age,pass,Age requirement satisfied (54 years)
+APP-81625,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-81625,WOOD,availability,pass,Overlap of 120 minutes
+APP-49153,ELEC,area_open,pass,Area is open
+APP-49153,ELEC,age,pass,Age requirement satisfied (45 years)
+APP-49153,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-49153,ELEC,availability,pass,Overlap of 120 minutes
+APP-59875,PRINT3D,area_open,pass,Area is open
+APP-59875,PRINT3D,age,pass,Age requirement satisfied (45 years)
+APP-59875,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-59875,PRINT3D,availability,pass,Overlap of 150 minutes
+APP-59875,WOOD,area_open,pass,Area is open
+APP-59875,WOOD,age,pass,Age requirement satisfied (45 years)
+APP-59875,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-59875,WOOD,availability,pass,Overlap of 150 minutes
+APP-68760,ELEC,area_open,pass,Area is open
+APP-68760,ELEC,age,pass,Age requirement satisfied (52 years)
+APP-68760,ELEC,induction,pass,Valid induction already on record
+APP-68760,ELEC,availability,pass,Overlap of 120 minutes
+APP-68760,PRINT3D,area_open,pass,Area is open
+APP-68760,PRINT3D,age,pass,Age requirement satisfied (52 years)
+APP-68760,PRINT3D,induction,pass,Valid induction already on record
+APP-68760,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-42211,PRINT3D,area_open,pass,Area is open
+APP-42211,PRINT3D,age,pass,Age requirement satisfied (43 years)
+APP-42211,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-42211,PRINT3D,availability,pass,Overlap of 150 minutes
+APP-76261,ELEC,area_open,pass,Area is open
+APP-76261,ELEC,age,pass,Age requirement satisfied (43 years)
+APP-76261,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-76261,ELEC,availability,pass,Overlap of 150 minutes
+APP-55149,TEXT,area_open,pass,Area is open
+APP-55149,TEXT,age,pass,Age requirement satisfied (52 years)
+APP-55149,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-55149,TEXT,availability,pass,Overlap of 120 minutes
+APP-71737,ELEC,area_open,pass,Area is open
+APP-71737,ELEC,age,pass,Age requirement satisfied (30 years)
+APP-71737,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-71737,ELEC,availability,pass,Overlap of 120 minutes
+APP-13921,WOOD,area_open,pass,Area is open
+APP-13921,WOOD,age,pass,Age requirement satisfied (44 years)
+APP-13921,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-13921,WOOD,availability,pass,Overlap of 150 minutes
+APP-96104,WOOD,area_open,pass,Area is open
+APP-96104,WOOD,age,pass,Age requirement satisfied (31 years)
+APP-96104,WOOD,induction,pass,Valid induction already on record
+APP-96104,WOOD,availability,pass,Overlap of 120 minutes
+APP-52200,METAL,area_open,pass,Area is open
+APP-52200,METAL,age,pass,Age requirement satisfied (28 years)
+APP-52200,METAL,induction,fail,Valid IND-METAL induction not found
+APP-52200,METAL,availability,pass,Overlap of 60 minutes
+APP-91888,ELEC,area_open,pass,Area is open
+APP-91888,ELEC,age,pass,Age requirement satisfied (48 years)
+APP-91888,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-91888,ELEC,availability,pass,Overlap of 150 minutes
+APP-91888,METAL,area_open,pass,Area is open
+APP-91888,METAL,age,pass,Age requirement satisfied (48 years)
+APP-91888,METAL,induction,fail,Valid IND-METAL induction not found
+APP-91888,METAL,availability,pass,Overlap of 120 minutes
+APP-98754,ELEC,area_open,pass,Area is open
+APP-98754,ELEC,age,pass,Age requirement satisfied (41 years)
+APP-98754,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-98754,ELEC,availability,pass,Overlap of 120 minutes
+APP-86459,METAL,area_open,pass,Area is open
+APP-86459,METAL,age,pass,Age requirement satisfied (29 years)
+APP-86459,METAL,induction,fail,Valid IND-METAL induction not found
+APP-86459,METAL,availability,pass,Overlap of 120 minutes
+APP-14580,TEXT,area_open,pass,Area is open
+APP-14580,TEXT,age,pass,Age requirement satisfied (45 years)
+APP-14580,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-14580,TEXT,availability,fail,No availability overlap of at least 60 minutes
+APP-24305,ELEC,area_open,pass,Area is open
+APP-24305,ELEC,age,pass,Age requirement satisfied (36 years)
+APP-24305,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-24305,ELEC,availability,pass,Overlap of 120 minutes
+APP-43448,METAL,area_open,pass,Area is open
+APP-43448,METAL,age,pass,Age requirement satisfied (33 years)
+APP-43448,METAL,induction,fail,Valid IND-METAL induction not found
+APP-43448,METAL,availability,pass,Overlap of 150 minutes
+APP-29403,PRINT3D,area_open,pass,Area is open
+APP-29403,PRINT3D,age,pass,Age requirement satisfied (26 years)
+APP-29403,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-29403,PRINT3D,availability,pass,Overlap of 180 minutes
+APP-73741,ELEC,area_open,pass,Area is open
+APP-73741,ELEC,age,pass,Age requirement satisfied (48 years)
+APP-73741,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-73741,ELEC,availability,pass,Overlap of 180 minutes
+APP-99001,PRINT3D,area_open,pass,Area is open
+APP-99001,PRINT3D,age,pass,Age requirement satisfied (44 years)
+APP-99001,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-99001,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-90006,WOOD,area_open,pass,Area is open
+APP-90006,WOOD,age,pass,Age requirement satisfied (47 years)
+APP-90006,WOOD,induction,pass,Valid induction already on record
+APP-90006,WOOD,availability,pass,Overlap of 120 minutes
+APP-38934,PRINT3D,area_open,pass,Area is open
+APP-38934,PRINT3D,age,pass,Age requirement satisfied (51 years)
+APP-38934,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-38934,PRINT3D,availability,pass,Overlap of 90 minutes
+APP-14506,METAL,area_open,pass,Area is open
+APP-14506,METAL,age,pass,Age requirement satisfied (38 years)
+APP-14506,METAL,induction,fail,Valid IND-METAL induction not found
+APP-14506,METAL,availability,pass,Overlap of 120 minutes
+APP-14506,TEXT,area_open,pass,Area is open
+APP-14506,TEXT,age,pass,Age requirement satisfied (38 years)
+APP-14506,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-14506,TEXT,availability,pass,Overlap of 120 minutes
+APP-36771,TEXT,area_open,pass,Area is open
+APP-36771,TEXT,age,pass,Age requirement satisfied (37 years)
+APP-36771,TEXT,induction,pass,Valid induction already on record
+APP-36771,TEXT,availability,pass,Overlap of 150 minutes
+APP-36771,WOOD,area_open,pass,Area is open
+APP-36771,WOOD,age,pass,Age requirement satisfied (37 years)
+APP-36771,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-36771,WOOD,availability,pass,Overlap of 150 minutes
+APP-50390,ELEC,area_open,pass,Area is open
+APP-50390,ELEC,age,pass,Age requirement satisfied (29 years)
+APP-50390,ELEC,induction,pass,Valid induction already on record
+APP-50390,ELEC,availability,pass,Overlap of 120 minutes
+APP-50390,TEXT,area_open,pass,Area is open
+APP-50390,TEXT,age,pass,Age requirement satisfied (29 years)
+APP-50390,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-50390,TEXT,availability,pass,Overlap of 60 minutes
+APP-12325,WOOD,area_open,pass,Area is open
+APP-12325,WOOD,age,fail,Applicant is 14; minimum age is 16
+APP-12325,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-12325,WOOD,availability,pass,Overlap of 120 minutes
+APP-43224,ELEC,area_open,pass,Area is open
+APP-43224,ELEC,age,pass,Age requirement satisfied (49 years)
+APP-43224,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-43224,ELEC,availability,pass,Overlap of 150 minutes
+APP-44419,ELEC,area_open,pass,Area is open
+APP-44419,ELEC,age,pass,Age requirement satisfied (47 years)
+APP-44419,ELEC,induction,pass,Valid induction already on record
+APP-44419,ELEC,availability,pass,Overlap of 150 minutes
+APP-25065,TEXT,area_open,pass,Area is open
+APP-25065,TEXT,age,pass,Age requirement satisfied (47 years)
+APP-25065,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-25065,TEXT,availability,pass,Overlap of 150 minutes
+APP-97163,WOOD,area_open,pass,Area is open
+APP-97163,WOOD,age,pass,Age requirement satisfied (34 years)
+APP-97163,WOOD,induction,pass,Valid induction already on record
+APP-97163,WOOD,availability,pass,Overlap of 180 minutes
+APP-91680,METAL,area_open,pass,Area is open
+APP-91680,METAL,age,pass,Age requirement satisfied (38 years)
+APP-91680,METAL,induction,fail,Valid IND-METAL induction not found
+APP-91680,METAL,availability,pass,Overlap of 90 minutes
+APP-52651,ELEC,area_open,pass,Area is open
+APP-52651,ELEC,age,pass,Age requirement satisfied (48 years)
+APP-52651,ELEC,induction,pass,Valid induction already on record
+APP-52651,ELEC,availability,pass,Overlap of 150 minutes
+APP-58848,ELEC,area_open,pass,Area is open
+APP-58848,ELEC,age,pass,Age requirement satisfied (23 years)
+APP-58848,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-58848,ELEC,availability,fail,No availability overlap of at least 60 minutes
+APP-76235,ELEC,area_open,pass,Area is open
+APP-76235,ELEC,age,pass,Age requirement satisfied (36 years)
+APP-76235,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-76235,ELEC,availability,pass,Overlap of 150 minutes
+APP-76235,WOOD,area_open,pass,Area is open
+APP-76235,WOOD,age,pass,Age requirement satisfied (36 years)
+APP-76235,WOOD,induction,pass,Valid induction already on record
+APP-76235,WOOD,availability,pass,Overlap of 150 minutes
+APP-32569,METAL,area_open,pass,Area is open
+APP-32569,METAL,age,pass,Age requirement satisfied (55 years)
+APP-32569,METAL,induction,fail,Valid IND-METAL induction not found
+APP-32569,METAL,availability,pass,Overlap of 150 minutes
+APP-32569,TEXT,area_open,pass,Area is open
+APP-32569,TEXT,age,pass,Age requirement satisfied (55 years)
+APP-32569,TEXT,induction,pass,Valid induction already on record
+APP-32569,TEXT,availability,pass,Overlap of 180 minutes
+APP-72420,ELEC,area_open,pass,Area is open
+APP-72420,ELEC,age,pass,Age requirement satisfied (49 years)
+APP-72420,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-72420,ELEC,availability,pass,Overlap of 120 minutes
+APP-15520,METAL,area_open,pass,Area is open
+APP-15520,METAL,age,pass,Age requirement satisfied (55 years)
+APP-15520,METAL,induction,fail,Valid IND-METAL induction not found
+APP-15520,METAL,availability,pass,Overlap of 120 minutes
+APP-41928,TEXT,area_open,pass,Area is open
+APP-41928,TEXT,age,pass,Age requirement satisfied (39 years)
+APP-41928,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-41928,TEXT,availability,pass,Overlap of 120 minutes
+APP-97537,ELEC,area_open,pass,Area is open
+APP-97537,ELEC,age,pass,Age requirement satisfied (41 years)
+APP-97537,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-97537,ELEC,availability,pass,Overlap of 120 minutes
+APP-97537,PRINT3D,area_open,pass,Area is open
+APP-97537,PRINT3D,age,pass,Age requirement satisfied (41 years)
+APP-97537,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-97537,PRINT3D,availability,pass,Overlap of 120 minutes
+APP-16095,ELEC,area_open,pass,Area is open
+APP-16095,ELEC,age,pass,Age requirement satisfied (54 years)
+APP-16095,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-16095,ELEC,availability,pass,Overlap of 150 minutes
+APP-83421,ELEC,area_open,pass,Area is open
+APP-83421,ELEC,age,pass,Age requirement satisfied (52 years)
+APP-83421,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-83421,ELEC,availability,pass,Overlap of 150 minutes
+APP-83421,METAL,area_open,pass,Area is open
+APP-83421,METAL,age,pass,Age requirement satisfied (52 years)
+APP-83421,METAL,induction,fail,Valid IND-METAL induction not found
+APP-83421,METAL,availability,pass,Overlap of 150 minutes
+APP-54708,WOOD,area_open,pass,Area is open
+APP-54708,WOOD,age,pass,Age requirement satisfied (38 years)
+APP-54708,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-54708,WOOD,availability,pass,Overlap of 90 minutes
+APP-28015,METAL,area_open,pass,Area is open
+APP-28015,METAL,age,pass,Age requirement satisfied (30 years)
+APP-28015,METAL,induction,fail,Valid IND-METAL induction not found
+APP-28015,METAL,availability,pass,Overlap of 120 minutes
+APP-68489,ELEC,area_open,pass,Area is open
+APP-68489,ELEC,age,pass,Age requirement satisfied (50 years)
+APP-68489,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-68489,ELEC,availability,pass,Overlap of 120 minutes
+APP-96973,METAL,area_open,pass,Area is open
+APP-96973,METAL,age,pass,Age requirement satisfied (38 years)
+APP-96973,METAL,induction,fail,Valid IND-METAL induction not found
+APP-96973,METAL,availability,pass,Overlap of 120 minutes
+APP-99743,ELEC,area_open,pass,Area is open
+APP-99743,ELEC,age,pass,Age requirement satisfied (40 years)
+APP-99743,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-99743,ELEC,availability,pass,Overlap of 150 minutes
+APP-99743,METAL,area_open,pass,Area is open
+APP-99743,METAL,age,pass,Age requirement satisfied (40 years)
+APP-99743,METAL,induction,fail,Valid IND-METAL induction not found
+APP-99743,METAL,availability,pass,Overlap of 180 minutes
+APP-13401,WOOD,area_open,pass,Area is open
+APP-13401,WOOD,age,pass,Age requirement satisfied (54 years)
+APP-13401,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-13401,WOOD,availability,pass,Overlap of 120 minutes
+APP-11347,TEXT,area_open,pass,Area is open
+APP-11347,TEXT,age,pass,Age requirement satisfied (43 years)
+APP-11347,TEXT,induction,fail,Valid IND-TEXT induction not found
+APP-11347,TEXT,availability,pass,Overlap of 120 minutes
+APP-51489,ELEC,area_open,pass,Area is open
+APP-51489,ELEC,age,pass,Age requirement satisfied (45 years)
+APP-51489,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-51489,ELEC,availability,pass,Overlap of 180 minutes
+APP-34784,ELEC,area_open,pass,Area is open
+APP-34784,ELEC,age,pass,Age requirement satisfied (44 years)
+APP-34784,ELEC,induction,pass,Valid induction already on record
+APP-34784,ELEC,availability,pass,Overlap of 150 minutes
+APP-45688,WOOD,area_open,pass,Area is open
+APP-45688,WOOD,age,pass,Age requirement satisfied (40 years)
+APP-45688,WOOD,induction,fail,Valid IND-WOOD induction not found
+APP-45688,WOOD,availability,pass,Overlap of 120 minutes
+APP-77431,ELEC,area_open,pass,Area is open
+APP-77431,ELEC,age,pass,Age requirement satisfied (52 years)
+APP-77431,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-77431,ELEC,availability,pass,Overlap of 180 minutes
+APP-92448,PRINT3D,area_open,pass,Area is open
+APP-92448,PRINT3D,age,pass,Age requirement satisfied (42 years)
+APP-92448,PRINT3D,induction,pass,Valid induction already on record
+APP-92448,PRINT3D,availability,pass,Overlap of 150 minutes
+APP-92448,TEXT,area_open,pass,Area is open
+APP-92448,TEXT,age,pass,Age requirement satisfied (42 years)
+APP-92448,TEXT,induction,pass,Valid induction already on record
+APP-92448,TEXT,availability,pass,Overlap of 150 minutes
+APP-18240,ELEC,area_open,pass,Area is open
+APP-18240,ELEC,age,pass,Age requirement satisfied (41 years)
+APP-18240,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-18240,ELEC,availability,pass,Overlap of 120 minutes
+APP-68739,ELEC,area_open,pass,Area is open
+APP-68739,ELEC,age,pass,Age requirement satisfied (46 years)
+APP-68739,ELEC,induction,fail,Valid IND-ELEC induction not found
+APP-68739,ELEC,availability,pass,Overlap of 150 minutes
+APP-41240,PRINT3D,area_open,pass,Area is open
+APP-41240,PRINT3D,age,pass,Age requirement satisfied (26 years)
+APP-41240,PRINT3D,induction,fail,Valid IND-PRINT induction not found
+APP-41240,PRINT3D,availability,pass,Overlap of 150 minutes
